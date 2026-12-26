@@ -1,0 +1,26 @@
+{
+  "params": {
+    "sigma_static_per_m": 0.0046298316486761155,
+    "sigma_temporal_per_m": 0.002872283649994447,
+    "corr_len_native_px": 27.69191327548662,
+    "native_f_px_per_rad": 427.34912109375,
+    "edge_g50_per_rad": 7.286181745132278,
+    "edge_exp": 2.0,
+    "texture_penalty": [
+      1.0,
+      1.35
+    ],
+    "surface_fill": [
+      0.9744444444444444,
+      1.0
+    ],
+    "bias_scale": 0.009608675574373598,
+    "bias_offset_m": 0.0004367948217503289,
+    "bias_scale_jitter": 0.005,
+    "bias_offset_jitter_m": 0.002,
+    "shadow_mrad": 4.0,
+    "stereo_baseline_m": 0.095,
+    "stereo_focal_px": 427.34912109375,
+    "disparity_subpixel_levels": 32
+  }
+}
